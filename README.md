@@ -25,7 +25,43 @@ This repository collects troubleshooting information and possible solutions.
 - Camera sensor chip: Not yet verified
 
 **Important:** RHYX M21-45 is a module marking. The actual camera sensor must be identified before compatibility can be confirmed.
+##Guidelines 
+How to Use This Code
 
+Open Arduino IDE on your computer.
+
+Install the ESP32 by Espressif Systems board package from Boards Manager.
+
+Download the code from this GitHub repository by clicking Code → Download ZIP.
+
+Extract the ZIP file and open CameraWebServer.ino in Arduino IDE. Keep all supporting files in the same sketch folder.
+
+Go to Tools → Board and select AI Thinker ESP32-CAM.
+
+Connect your ESP32-CAM to your computer using a USB programmer or ESP32-CAM-MB adapter.
+
+If using a USB-to-serial programmer, connect GPIO0 to GND to enter flashing mode.
+
+Select the correct COM Port under Tools.
+
+Click Upload.
+
+Once uploading finishes, disconnect GPIO0 from GND (if connected) and press RESET.
+
+Open Serial Monitor and set the baud rate to 115200.
+
+On your phone, open Wi-Fi settings and connect to:
+
+Wi-Fi Name: ESP32-CAM
+Password: 12345678
+
+Open your phone's browser and enter:
+
+http://192.168.4.1
+
+If the camera and web server initialize successfully, the ESP32-CAM camera interface will appear.
+
+Note: This code uses an experimental RGB565 configuration for the RHYX M21-45 camera. Compatibility is not guaranteed for every module.
 ## Experimental Camera Configuration
 
 One configuration worth testing is:
