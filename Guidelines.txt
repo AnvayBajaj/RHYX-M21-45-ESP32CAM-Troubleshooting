@@ -32,5 +32,16 @@ Open your phone's browser and enter:
 http://192.168.4.1
 
 If the camera and web server initialize successfully, the ESP32-CAM camera interface will appear.
+Please Note:
+
+This code is an experimental workaround for the RHYX M21-45 camera.
+
+It is mainly designed to open the camera webpage. Special effects, LED intensity controls, and other features might not work properly.
+
+If the camera image looks blurry, simply reload the webpage and check whether the image improves.
+
+Not all RHYX M21-45 modules are guaranteed to work with this code.
+
+
 
 Note: This code uses an experimental RGB565 configuration for the RHYX M21-45 camera. Compatibility is not guaranteed for every module.
