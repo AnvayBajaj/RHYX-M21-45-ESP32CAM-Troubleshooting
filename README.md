@@ -1,5 +1,16 @@
 # RHYX M21-45 ESP32-CAM Camera Not Working: Compatibility and RGB565 Troubleshooting
 Troubleshooting and experimental fixes for RHYX M21-45 camera modules used with AI-Thinker ESP32-CAM boards, including RGB565 configuration, Arduino compilation errors, and Wi-Fi camera streaming.
+Please Note:
+
+This code is an experimental workaround for the RHYX M21-45 camera.
+
+It is mainly designed to open the camera webpage. Special effects, LED intensity controls, and other features might not work properly.
+
+If the camera image looks blurry, simply reload the webpage and check whether the image improves.
+
+Not all RHYX M21-45 modules are guaranteed to work with this code.
+
+
 # RHYX M21-45 ESP32-CAM Troubleshooting
 
 This repository documents troubleshooting attempts and experimental fixes for the RHYX M21-45 camera module used with the AI-Thinker ESP32-CAM.
